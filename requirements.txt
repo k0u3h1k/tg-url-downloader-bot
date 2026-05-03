@@ -1,0 +1,9 @@
+pyrogram
+tgcrypto
+aiohttp
+aiosqlite
+python-dotenv
+yt-dlp
+pillow
+feedparser
+gdown
